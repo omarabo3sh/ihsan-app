@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">CharityAdmin</string>
+    <string name="app_name">Ihsan</string>
     <string name="user_has_no_code">User has no code assigned</string>
     <!-- Common -->
     <string name="ok">OK</string>
@@ -26,12 +26,12 @@
     <!-- ==================== SPRINT 11C - NEW STRINGS ==================== -->
 
     <!-- App Branding - Extended -->
-    <string name="app_name_full">Dar Masr Charity Organization</string>
-    <string name="app_name_short">Dar Masr</string>
-    <string name="app_name_display">دار مصر</string>
-    <string name="app_subtitle">Charity Administration</string>
-    <string name="app_logo_desc">Dar Masr Charity Logo</string>
-    <string name="app_version">v2.0</string>
+    <string name="app_name_full">Ihsan Charity Management</string>
+    <string name="app_name_short">Ihsan</string>
+    <string name="app_name_display">إحسان</string>
+    <string name="app_subtitle">Charity Management</string>
+    <string name="app_logo_desc">Ihsan Charity Logo</string>
+    <string name="app_version">v1.0</string>
 
     <!-- Navigation Drawer - Roles -->
     <string name="role_owner">Owner</string>
@@ -489,7 +489,7 @@
     <!-- About -->
     <string name="about">About</string>
     <string name="version">Version</string>
-    <string name="developed_by">Developed for Dar Masr Charity</string>
+    <string name="developed_by">Developed by Ihsan Team</string>
     <string name="contact_support">Contact Support</string>
 
     <!-- Owner Only -->

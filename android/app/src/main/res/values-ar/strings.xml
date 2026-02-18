@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">إدارة المؤسسة</string>
+    <string name="app_name">إحسان</string>
     <string name="user_has_no_code">المستخدم ليس لديه كود</string>
 
     <!-- Common -->
@@ -27,12 +27,12 @@
     <!-- ==================== SPRINT 11C - NEW STRINGS ==================== -->
 
     <!-- App Branding - Extended -->
-    <string name="app_name_full">مؤسسة دار مصر الخيرية</string>
-    <string name="app_name_short">دار مصر</string>
-    <string name="app_name_display">دار مصر</string>
-    <string name="app_subtitle">إدارة المؤسسة الخيرية</string>
-    <string name="app_logo_desc">شعار مؤسسة دار مصر</string>
-    <string name="app_version">v2.0</string>
+    <string name="app_name_full">إحسان لإدارة المؤسسات الخيرية</string>
+    <string name="app_name_short">إحسان</string>
+    <string name="app_name_display">إحسان</string>
+    <string name="app_subtitle">إدارة المؤسسات الخيرية</string>
+    <string name="app_logo_desc">شعار إحسان</string>
+    <string name="app_version">v1.0</string>
 
     <!-- Navigation Drawer - Roles -->
     <string name="role_owner">مالك</string>
@@ -490,7 +490,7 @@
     <!-- About -->
     <string name="about">حول التطبيق</string>
     <string name="version">الإصدار</string>
-    <string name="developed_by">تم التطوير لمؤسسة دار مصر الخيرية</string>
+    <string name="developed_by">تم التطوير بواسطة فريق إحسان</string>
     <string name="contact_support">تواصل مع الدعم</string>
 
     <!-- Owner Only -->

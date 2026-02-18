@@ -9,21 +9,20 @@ plugins {
 }
 
 android {
-    namespace = "com.darmasr.charity"
+    namespace = "com.ihsan.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.darmasr.charity.administration"
+        applicationId = "com.ihsan.app"
         minSdk = 24
         targetSdk = 34
-        versionCode = 3
-        versionName = "2.0"
+        versionCode = 1
+        versionName = "1.0"
 
-        // Google Sheets API URL
-// ✅ CORRECT (no trailing slash)
-// ✅ CORRECT - ends with / but NO exec
-        buildConfigField("String", "API_URL", "\"https://script.google.com/macros/s/AKfycbyvcoRPU71DVlZvHt5c_XKOHpLex44zFS_3tyUVmLS51H3hY4p-phyJIPj0wNSnrdHV/\"")        // Email domain for fake email authentication
-        buildConfigField("String", "AUTH_EMAIL_DOMAIN", "\"@charity.local\"")
+        // Cloud Functions base URL (will be updated after Firebase project creation)
+        buildConfigField("String", "FUNCTIONS_BASE_URL", "\"https://us-central1-ihsan-app.cloudfunctions.net/\"")
+        // Email domain for real email authentication
+        buildConfigField("String", "AUTH_EMAIL_DOMAIN", "\"@ihsan.app\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
