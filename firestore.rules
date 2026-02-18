@@ -1,0 +1,43 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOrgMember(orgId) {
+      return isAuthenticated() &&
+        exists(/databases/$(database)/documents/user_orgs/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/user_orgs/$(request.auth.uid)).data.orgId == orgId;
+    }
+
+    function isOrgOwner(orgId) {
+      return isAuthenticated() &&
+        get(/databases/$(database)/documents/organizations/$(orgId)).data.ownerUid == request.auth.uid;
+    }
+
+    function isOrgStaff(orgId) {
+      return isOrgMember(orgId);
+    }
+
+    // Organizations: only members can read, owner can write
+    match /organizations/{orgId} {
+      allow read: if isOrgMember(orgId);
+      allow write: if isOrgOwner(orgId);
+      allow create: if isAuthenticated();
+    }
+
+    // User-org mapping: only the user themselves
+    match /user_orgs/{uid} {
+      allow read, write: if request.auth.uid == uid;
+    }
+
+    // Org-scoped data: only org members can read, staff can write
+    match /orgs/{orgId}/{document=**} {
+      allow read: if isOrgMember(orgId);
+      allow write: if isOrgStaff(orgId);
+    }
+  }
+}

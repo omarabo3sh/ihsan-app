@@ -1,0 +1,51 @@
+# === Root ===
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# === Android ===
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+android/app/release/
+android/*.jks
+android/*KeyStore*
+android/CharityKeyStorePass.txt
+android/app/google-services.json
+*.zip
+
+# === iOS ===
+ios/build/
+ios/DerivedData/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+ios/Pods/
+ios/.build/
+ios/GoogleService-Info.plist
+
+# === Cloud Functions ===
+functions/node_modules/
+functions/lib/
+functions/.env
+functions/.env.local
+
+# === Firebase ===
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# === Secrets ===
+*.env
+*.env.local
+*.keystore
+*.jks

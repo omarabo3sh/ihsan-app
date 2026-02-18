@@ -1,0 +1,675 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">إدارة المؤسسة</string>
+    <string name="user_has_no_code">المستخدم ليس لديه كود</string>
+
+    <!-- Common -->
+    <string name="ok">حسناً</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="close">إغلاق</string>
+    <string name="back">رجوع</string>
+    <string name="done">تم</string>
+    <string name="add">إضافة</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="refresh">تحديث</string>
+    <string name="loading">جاري التحميل...</string>
+    <string name="success">نجاح</string>
+    <string name="error">خطأ</string>
+    <string name="warning">تحذير</string>
+    <string name="or">أو</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="unknown">غير معروف</string>
+    <string name="user">مستخدم</string>
+
+    <!-- ==================== SPRINT 11C - NEW STRINGS ==================== -->
+
+    <!-- App Branding - Extended -->
+    <string name="app_name_full">مؤسسة دار مصر الخيرية</string>
+    <string name="app_name_short">دار مصر</string>
+    <string name="app_name_display">دار مصر</string>
+    <string name="app_subtitle">إدارة المؤسسة الخيرية</string>
+    <string name="app_logo_desc">شعار مؤسسة دار مصر</string>
+    <string name="app_version">v2.0</string>
+
+    <!-- Navigation Drawer - Roles -->
+    <string name="role_owner">مالك</string>
+    <string name="role_admin">مدير</string>
+    <string name="role_user">مستخدم</string>
+    <string name="change_branch">تغيير الفرع</string>
+    <string name="branch_not_selected">غير محدد</string>
+
+    <!-- Error Messages - Extended -->
+    <string name="unknown_error">خطأ غير معروف</string>
+    <string name="operation_failed">فشلت العملية</string>
+    <string name="failed_to_upload_photo">فشل رفع الصورة</string>
+    <string name="consumption_failed">فشل التسليم</string>
+
+    <!-- Guest - Extended -->
+    <string name="serve_to_visitor">تسليم لزائر</string>
+
+    <!-- ==================== END SPRINT 11C NEW STRINGS ==================== -->
+
+    <!-- Home Screen -->
+    <string name="total_overview">نظرة عامة</string>
+    <string name="beneficiaries">المستفيدين</string>
+    <string name="total_meals">إجمالي الوجبات</string>
+    <string name="today_statistics">إحصائيات اليوم</string>
+    <string name="logged_in">تسجيل الدخول</string>
+    <string name="login_meals">وجبات الدخول</string>
+    <string name="consumed">تم التسليم</string>
+    <string name="meals_served">وجبات مقدمة</string>
+    <string name="members">أعضاء</string>
+    <string name="meals">وجبات</string>
+    <string name="quick_actions_qr">إجراءات سريعة (QR)</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="consume">تسليم</string>
+    <string name="scan_qr_login">مسح QR للدخول</string>
+    <string name="scan_qr_serve">مسح QR للتسليم</string>
+    <string name="groups">المجموعات</string>
+    <string name="manage_groups">إدارة المجموعات</string>
+    <string name="view_sheets">عرض البيانات</string>
+    <string name="open_data">فتح البيانات</string>
+    <string name="manual_entry_no_qr">إدخال يدوي (بدون QR)</string>
+    <string name="manual_login">دخول يدوي</string>
+    <string name="manual_consume">تسليم يدوي</string>
+    <string name="enter_user_id_or_national_id">أدخل كود المستخدم أو الرقم القومي</string>
+    <string name="user_id_or_national_id">كود المستخدم أو الرقم القومي</string>
+    <string name="live_auto_refresh_on">مباشر • التحديث التلقائي</string>
+    <string name="auto_refresh_off">التحديث التلقائي متوقف</string>
+    <string name="upload_attendance">رفع الحضور</string>
+    <string name="add_user">إضافة مستخدم</string>
+
+    <!-- Confirmation Dialog -->
+    <string name="confirm_login">تأكيد تسجيل الدخول</string>
+    <string name="confirm_consumption">تأكيد التسليم</string>
+    <string name="confirm_login_message">هل أنت متأكد من تسجيل دخول هذا المستخدم؟</string>
+    <string name="confirm_consume_message">هل أنت متأكد من تسجيل التسليم؟</string>
+    <string name="national_id">الرقم القومي</string>
+    <string name="meal_count">عدد الوجبات</string>
+    <string name="checking_status">جاري التحقق من الحالة...</string>
+    <string name="confirm_meal_delivery">تأكيد تسليم الوجبة</string>
+    <string name="deliver_meal_question">هل تريد تسليم الوجبة لهذا المستخدم؟</string>
+
+    <!-- Status Messages -->
+    <string name="user_not_found">المستخدم غير موجود</string>
+    <string name="user_already_logged_in">هذا المستخدم سجل دخوله اليوم بالفعل</string>
+    <string name="user_already_consumed">هذا المستخدم استلم وجباته اليوم بالفعل</string>
+    <string name="login_successful">تم تسجيل الدخول بنجاح</string>
+    <string name="consumption_successful">تم التسليم بنجاح</string>
+    <string name="camera_permission_required">مطلوب إذن الكاميرا</string>
+    <string name="user_not_in_group">المستخدم غير موجود في هذه المجموعة</string>
+    <string name="qr_scan_error">خطأ في مسح QR</string>
+    <string name="failed_to_load_group">تعذر تحميل المجموعة</string>
+
+    <!-- Add User Screen -->
+    <string name="photos">الصور</string>
+    <string name="id_card_photo">صورة البطاقة</string>
+    <string name="profile_photo">الصورة الشخصية</string>
+    <string name="tap_to_add">اضغط للإضافة</string>
+    <string name="name_required_label">الاسم *</string>
+    <string name="national_id_label">الرقم القومي (14 رقم) *</string>
+    <string name="phone_number_label">رقم الهاتف</string>
+    <string name="job_occupation">الوظيفة</string>
+    <string name="number_of_meals_label">عدد الوجبات</string>
+    <string name="code_number_label">رقم الكود *</string>
+    <string name="name_required">الاسم مطلوب</string>
+    <string name="national_id_invalid">الرقم القومي يجب أن يكون 14 رقم</string>
+    <string name="code_number_required">رقم الكود مطلوب</string>
+    <string name="national_id_exists">هذا الرقم القومي موجود بالفعل</string>
+    <string name="please_wait_uploading">يرجى الانتظار حتى يتم رفع الصور</string>
+    <string name="user_added_successfully">تمت إضافة المستخدم بنجاح!</string>
+    <string name="add_another">إضافة آخر</string>
+
+    <!-- Photo Source Dialog -->
+    <string name="choose_photo_source">اختر مصدر الصورة</string>
+    <string name="camera">الكاميرا</string>
+    <string name="gallery">المعرض</string>
+
+    <!-- Photo Missing Warning -->
+    <string name="photos_missing_tap_to_add">الصور مفقودة - انقر على الصورة الفارغة للإضافة</string>
+
+    <!-- Meal Consumption Dialog (Group) -->
+    <string name="meal_consumption">تسليم الوجبات</string>
+    <string name="total">الإجمالي</string>
+    <string name="collected">تم التسليم</string>
+    <string name="remaining">المتبقي</string>
+    <string name="select_consumption_type">اختر نوع التسليم:</string>
+    <string name="own_meals_only">وجباته فقط</string>
+    <string name="own_meals_desc">%d وجبة لـ %s</string>
+    <string name="all_remaining_meals">كل الوجبات المتبقية</string>
+    <string name="all_remaining_desc">%d وجبة لجميع الأعضاء</string>
+    <string name="custom_amount">كمية مخصصة</string>
+    <string name="custom_amount_desc">أدخل عدد الوجبات</string>
+    <string name="consume_meals">تسليم %d وجبة</string>
+    <string name="enter_meal_count">أدخل عدد الوجبات</string>
+    <string name="max_meals">الحد الأقصى: %d وجبة</string>
+
+    <!-- Group Management -->
+    <string name="group_management">إدارة المجموعة</string>
+    <string name="members_count">الأعضاء</string>
+    <string name="todays_meal_status">حالة الوجبات اليوم</string>
+    <string name="live">مباشر</string>
+    <string name="delivered">تم التسليم</string>
+    <string name="delivered_by">تم التسليم بواسطة %s</string>
+    <string name="quick_actions">إجراءات سريعة</string>
+    <string name="add_member">إضافة عضو</string>
+    <string name="qr_or_manual">QR أو إدخال يدوي</string>
+    <string name="serve_meal">تقديم وجبة</string>
+    <string name="scan_to_serve">مسح للتسليم</string>
+    <string name="members_list">الأعضاء (%d)</string>
+    <string name="scan_and_serve">مسح وتقديم</string>
+    <string name="remove_from_group">إزالة من المجموعة</string>
+    <string name="scan_qr_to_serve">مسح QR لتقديم الوجبة</string>
+    <string name="add_member_to_group">إضافة عضو للمجموعة</string>
+    <string name="refresh_data">تحديث البيانات</string>
+
+    <!-- Add Member Dialog -->
+    <string name="add_member_to_group_title">إضافة عضو للمجموعة</string>
+    <string name="scan_qr_code">مسح رمز QR</string>
+    <string name="fast_and_easy">سريع وسهل</string>
+    <string name="manual_entry">إدخال يدوي</string>
+    <string name="user_code">كود المستخدم</string>
+    <string name="enter_user_code">أدخل كود المستخدم</string>
+    <string name="enter_national_id">أدخل الرقم القومي (14 رقم)</string>
+    <string name="member_added_success">تم إضافة %s للمجموعة بنجاح!</string>
+
+    <!-- Sheet Viewer Screen -->
+    <string name="sheet_viewer_title">عارض البيانات والإدارة</string>
+    <string name="all_members">جميع الأعضاء</string>
+    <string name="management">الإدارة</string>
+    <string name="open_sheet">فتح الجدول</string>
+    <string name="full_sync">مزامنة كاملة</string>
+    <string name="no_members_found">لا يوجد أعضاء</string>
+    <string name="pull_to_sync">اسحب للأسفل للمزامنة</string>
+    <string name="no_groups_created">لا توجد مجموعات</string>
+    <string name="groups_will_sync">سيتم مزامنة المجموعات من Google Sheets</string>
+    <string name="overall_statistics">الإحصائيات العامة</string>
+    <string name="total_members">إجمالي الأعضاء</string>
+    <string name="members_in_groups">أعضاء في مجموعات</string>
+    <string name="members_without_groups">أعضاء بدون مجموعات</string>
+    <string name="total_groups">إجمالي المجموعات</string>
+    <string name="total_meals_all">إجمالي الوجبات (الكل)</string>
+    <string name="group_meals">وجبات المجموعات</string>
+    <string name="user_id">معرف المستخدم</string>
+    <string name="not_provided">غير متوفر</string>
+    <string name="not_in_any_group">غير منضم لأي مجموعة</string>
+    <string name="group_label">مجموعة %d</string>
+    <string name="no_group">بدون مجموعة</string>
+    <string name="view_details">عرض التفاصيل</string>
+    <string name="manage_group">إدارة المجموعة</string>
+    <string name="total_meals_label">%d وجبة إجمالي</string>
+    <string name="id_label">المعرف: %d</string>
+
+    <!-- Group List Screen -->
+    <string name="syncing_with_sheets">جاري المزامنة مع Google Sheets...</string>
+    <string name="no_groups_found">لا توجد مجموعات</string>
+    <string name="sync_from_sheets">مزامنة من Sheets</string>
+    <string name="create_group">إنشاء مجموعة</string>
+    <string name="delete_group">حذف المجموعة</string>
+    <string name="delete_group_confirm">هل أنت متأكد من حذف \"%s\"؟</string>
+    <string name="delete_group_warning">سيؤدي هذا إلى إزالة جميع الأعضاء من المجموعة ومزامنة الحذف مع Google Sheets. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="total_meals_count">إجمالي الوجبات: %d</string>
+
+    <!-- Create Group Screen -->
+    <string name="create_group_title">إنشاء مجموعة</string>
+    <string name="create_new_group">إنشاء مجموعة جديدة</string>
+    <string name="group_name">اسم المجموعة</string>
+    <string name="enter_group_name">أدخل اسم المجموعة</string>
+    <string name="admin_user_you">أول عضو</string>
+    <string name="national_id_or_user_id">الرقم القومي أو معرف المستخدم</string>
+    <string name="scan_qr_or_enter_id">امسح QR أو أدخل المعرف</string>
+    <string name="scan_qr">مسح QR</string>
+    <string name="found_user">✓ تم العثور على: %s</string>
+    <string name="admin_description">كمنشئ للمجموعة، ستكون المشرف (الأدمن) المسؤول عنها. يمكنك إضافة الأعضاء، تحديد الصلاحيات، وإدارة وجبات المجموعة.</string>
+    <string name="please_enter_group_name">يرجى إدخال اسم المجموعة</string>
+    <string name="please_scan_or_enter_id">يرجى مسح QR أو إدخال الرقم القومي</string>
+    <string name="scanned_value">تم المسح: %s</string>
+    <string name="found_name">تم العثور على: %s</string>
+
+    <!-- Add User Screen Extended -->
+    <string name="add_user_title">إضافة مستخدم</string>
+    <string name="id_card">البطاقة</string>
+    <string name="name_label">الاسم *</string>
+    <string name="national_id_14_digits">الرقم القومي * (14 رقم)</string>
+    <string name="phone_11_digits">رقم الهاتف (11 رقم)</string>
+    <string name="number_of_meals">عدد الوجبات *</string>
+    <string name="code_number">رقم الكود *</string>
+    <string name="national_id_must_14">الرقم القومي يجب أن يكون 14 رقم</string>
+    <string name="national_id_only_numbers">الرقم القومي يجب أن يحتوي على أرقام فقط</string>
+    <string name="phone_must_11">رقم الهاتف يجب أن يكون 11 رقم</string>
+    <string name="phone_only_numbers">رقم الهاتف يجب أن يحتوي على أرقام فقط</string>
+    <string name="code_only_numbers">الكود يجب أن يحتوي على أرقام فقط</string>
+    <string name="invalid_code_number">رقم كود غير صالح</string>
+    <string name="please_enter_name">يرجى إدخال الاسم</string>
+    <string name="national_id_must_exactly_14">الرقم القومي يجب أن يكون 14 رقم بالضبط</string>
+    <string name="national_id_exists_db">الرقم القومي موجود بالفعل في قاعدة البيانات</string>
+    <string name="phone_must_exactly_11">رقم الهاتف يجب أن يكون 11 رقم بالضبط</string>
+    <string name="phone_exists_db">رقم الهاتف موجود بالفعل في قاعدة البيانات</string>
+    <string name="please_enter_code">يرجى إدخال رقم الكود</string>
+    <string name="code_exists_db">رقم الكود موجود بالفعل في قاعدة البيانات</string>
+    <string name="please_enter_meals">يرجى إدخال عدد الوجبات</string>
+    <string name="meals_code_must_numbers">عدد الوجبات ورقم الكود يجب أن يكونا أرقام صحيحة</string>
+
+    <!-- Sheets Integration -->
+    <string name="checking_from_sheets">جاري التحقق من السيرفر...</string>
+    <string name="from_sheets">من الشيت</string>
+    <string name="verified_not_consumed">تم التحقق: لم يستلم بعد</string>
+
+    <!-- Member Selection -->
+    <string name="select_members">اختيار الأعضاء</string>
+    <string name="select_members_desc">اختر أعضاء محددين للتسليم</string>
+    <string name="select_all">تحديد الكل</string>
+    <string name="deselect_all">إلغاء تحديد الكل</string>
+    <string name="selected_members_count">تم تحديد: %1$d عضو (%2$d وجبة)</string>
+
+    <!-- Custom Amount -->
+    <string name="invalid_amount_error">يرجى إدخال قيمة بين 1 و %1$d</string>
+
+    <!-- Update User Screen -->
+    <string name="exists_for_user">موجود لـ: %s (اضغط للعرض)</string>
+    <string name="user_already_exists">المستخدم موجود بالفعل</string>
+    <string name="do_you_want_to_edit">هل تريد تعديل بيانات هذا المستخدم؟</string>
+    <string name="edit_user">تعديل المستخدم</string>
+    <string name="update_user">تحديث المستخدم</string>
+    <string name="search_for_user">البحث عن مستخدم</string>
+    <string name="search_by_id_national_phone">أدخل الكود أو الرقم القومي أو رقم الهاتف</string>
+    <string name="enter_id_national_phone">الكود / الرقم القومي / الهاتف</string>
+    <string name="search">بحث</string>
+    <string name="editing_user">تعديل المستخدم</string>
+    <string name="search_another">بحث آخر</string>
+    <string name="save_changes">حفظ التغييرات</string>
+    <string name="delete_user">حذف المستخدم</string>
+    <string name="delete_user_confirm">هل أنت متأكد من حذف \"%s\"؟</string>
+    <string name="this_action_cannot_be_undone">لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="user_updated_successfully">تم تحديث بيانات المستخدم بنجاح</string>
+    <string name="update_failed">فشل تحديث المستخدم</string>
+    <string name="delete_failed">فشل حذف المستخدم</string>
+    <string name="please_enter_search_value">الرجاء إدخال قيمة للبحث</string>
+    <string name="phone">الهاتف</string>
+    <string name="group">المجموعة</string>
+    <string name="add_new_user">إضافة مستخدم جديد</string>
+    <string name="update_existing_user">تحديث مستخدم موجود</string>
+    <string name="search_and_edit_user">البحث وتعديل بيانات المستخدم</string>
+    <string name="user_deleted_successfully">تم حذف المستخدم بنجاح</string>
+
+    <!-- Photo Related -->
+    <string name="photo_missing_tap_edit">الصورة مفقودة - اضغط للتعديل</string>
+    <string name="processing">جاري المعالجة...</string>
+    <string name="no_id_card">لا توجد بطاقة</string>
+    <string name="no_photo">لا توجد صورة</string>
+    <string name="photos_missing_tap_edit">الصور مفقودة - اضغط تعديل للتحديث</string>
+    <string name="photos_missing">الصور مفقودة</string>
+
+    <!-- Status -->
+    <string name="status">الحالة</string>
+    <string name="already_collected">تم الاستلام</string>
+    <string name="select_search_type">اختر نوع البحث</string>
+    <string name="enter_phone">أدخل رقم الهاتف</string>
+
+    <!-- Group Selector -->
+    <string name="group_optional">المجموعة (اختياري)</string>
+    <string name="group_meals_count">%d وجبات</string>
+    <string name="select_group">اختر المجموعة</string>
+    <string name="change_group">تغيير المجموعة</string>
+    <string name="group_assigned">تم تعيين المجموعة</string>
+    <string name="user_added_to_group">تمت إضافة المستخدم إلى المجموعة بنجاح</string>
+    <string name="group_members_count">%d أعضاء</string>
+    <string name="edit_this_user">تعديل هذا المستخدم</string>
+    <string name="found_existing_user_with">تم العثور على مستخدم موجود بـ</string>
+    <string name="group_options">خيارات المجموعة</string>
+    <string name="group_consumption_options">خيارات استهلاك المجموعة</string>
+    <string name="open_group_management">فتح إدارة المجموعة</string>
+    <string name="confirm_own_meal_only">سيتم استهلاك وجبات هذا العضو فقط</string>
+    <string name="consume_own_meals">استهلاك الوجبات الخاصة</string>
+
+    <!-- Queue Screen -->
+    <string name="queue">قائمة الانتظار</string>
+    <string name="serve_in_order">التسليم بالترتيب</string>
+    <string name="serve_from_queue">التسليم من الطابور</string>
+    <string name="enter_user_to_serve">أدخل بيانات المستفيد للتسليم</string>
+    <string name="search_and_serve">بحث وتسليم</string>
+    <string name="confirm_serve">تأكيد التسليم</string>
+    <string name="confirm_serve_message">هل تريد تسليم الوجبة لهذا المستفيد؟</string>
+
+    <!-- Queue Tabs -->
+    <string name="tab_waiting">الانتظار</string>
+    <string name="tab_served">تم التسليم</string>
+    <string name="tab_absent">غائب</string>
+    <string name="tab_guests">ضيوف</string>
+
+    <!-- Queue Stats Header -->
+    <string name="stat_waiting">في الانتظار</string>
+    <string name="stat_served">تم التسليم</string>
+    <string name="stat_absent">غائب</string>
+    <string name="guests_today">ضيوف اليوم</string>
+    <string name="guests_today_count">ضيوف اليوم: %1$d (%2$d وجبة)</string>
+
+    <!-- Queue Search Types -->
+    <string name="search_by_code">كود المستفيد</string>
+    <string name="search_by_national_id">الرقم القومي</string>
+    <string name="search_by_phone">رقم الهاتف</string>
+    <string name="enter_code_hint">أدخل كود المستفيد</string>
+    <string name="enter_national_id_hint">أدخل الرقم القومي</string>
+    <string name="enter_phone_hint">أدخل رقم الهاتف</string>
+
+    <!-- Queue Confirmation -->
+    <string name="in_queue_since">في قائمة الانتظار منذ %1$s</string>
+
+    <!-- Queue Status -->
+    <string name="next_in_queue">التالي</string>
+    <string name="meal_count_format">%1$d وجبة</string>
+    <string name="meal">وجبة</string>
+
+    <!-- Queue Empty States -->
+    <string name="empty_waiting_queue">لا يوجد أحد في الانتظار\nاستخدم QR أو الإدخال اليدوي للتسليم</string>
+    <string name="empty_served_list">لا يوجد أحد تم تسليمه بعد</string>
+    <string name="empty_absent_list">لا يوجد غائبين</string>
+    <string name="empty_guests_list">لا يوجد ضيوف اليوم\nاضغط على + لإضافة ضيف</string>
+
+    <!-- Absent Actions -->
+    <string name="mark_absent">تسجيل غياب</string>
+    <string name="mark_absent_title">تسجيل غياب</string>
+    <string name="mark_absent_message">هل تريد تسجيل هذا الشخص كغائب؟</string>
+    <string name="mark_absent_note">يمكن تسليمه لاحقاً من قائمة الغائبين</string>
+    <string name="confirm_absent">تأكيد الغياب</string>
+    <string name="return_to_queue">إرجاع للانتظار</string>
+    <string name="view_and_serve">عرض وتسليم</string>
+
+    <!-- Queue Success Messages -->
+    <string name="serve_success">تم التسليم بنجاح ✓</string>
+    <string name="serve_success_message">%1$s - %2$d وجبة</string>
+    <string name="absent_success">تم التسجيل كغائب</string>
+    <string name="absent_success_message">%1$s - تم التسجيل كغائب</string>
+    <string name="return_success">تم الإرجاع للانتظار</string>
+    <string name="return_success_message">%1$s - تم الإرجاع للانتظار</string>
+
+    <!-- Queue Error Messages -->
+    <string name="already_consumed_today">تم استلام الوجبة مسبقاً اليوم</string>
+    <string name="already_logged_in">تم تسجيل الحضور مسبقاً</string>
+    <string name="serve_failed">فشل التسليم</string>
+
+    <!-- Guest Dialog -->
+    <string name="add_guest">إضافة ضيف</string>
+    <string name="serve_guest">تسليم وجبة لضيف</string>
+    <string name="guest_phone_label">رقم الهاتف (اختياري)</string>
+    <string name="guest_phone_hint">01xxxxxxxxx</string>
+    <string name="guest_name_label">الاسم (اختياري)</string>
+    <string name="guest_name_hint">سيتم توليده تلقائياً</string>
+    <string name="guest_meal_count">عدد الوجبات</string>
+    <string name="serve_meals">تسليم الوجبات</string>
+
+    <!-- Repeat Guest Warning -->
+    <string name="repeat_guest">ضيف متكرر</string>
+    <string name="repeat_guest_info">%1$s - %2$d زيارة سابقة</string>
+    <string name="repeat_guest_warning">تنبيه: هذا الرقم مسجل من قبل</string>
+    <string name="phone_already_registered_today">هذا الرقم تم تسجيله اليوم بالفعل</string>
+
+    <!-- Guest Success Messages -->
+    <string name="guest_served_success">✓ تم تسليم الوجبة للضيف</string>
+    <string name="guest_served_message">تم تسليم %1$d وجبة للضيف\n%2$s</string>
+
+    <!-- Guest Card -->
+    <string name="guest_id_format">ID: %1$d</string>
+    <string name="guest_meal_format">%1$d وجبة</string>
+    <string name="guest_phone_format">📞 %1$s</string>
+    <string name="view_history">السجل</string>
+
+    <!-- Phone History Dialog -->
+    <string name="visit_history">سجل الزيارات</string>
+    <string name="no_history_for_phone">لا يوجد سجل لهذا الرقم</string>
+    <string name="total_visits">إجمالي الزيارات</string>
+    <string name="total_visits_count">%1$d زيارة</string>
+    <string name="total_meals_served">إجمالي الوجبات</string>
+    <string name="visit">زيارة</string>
+    <string name="visits">زيارات</string>
+
+    <!-- Guest Statistics -->
+    <string name="guest_stats">إحصائيات الضيوف</string>
+    <string name="total_guests">إجمالي الضيوف</string>
+    <string name="total_guest_meals">إجمالي وجبات الضيوف</string>
+    <string name="guest">ضيف</string>
+    <string name="guests">ضيوف</string>
+
+    <!-- User Info Labels -->
+    <string name="user_name">الاسم</string>
+    <string name="phone_number">رقم الهاتف</string>
+    <string name="staff">الموظف</string>
+    <string name="date">التاريخ</string>
+    <string name="time">الوقت</string>
+    <string name="served_at">وقت التسليم</string>
+    <string name="served_by">تم التسليم بواسطة</string>
+    <string name="view">عرض</string>
+
+    <!-- Login Screen -->
+    <string name="username">اسم المستخدم</string>
+    <string name="enter_username">أدخل اسم المستخدم</string>
+    <string name="password">كلمة المرور</string>
+    <string name="enter_password">أدخل كلمة المرور</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="sign_in_to_continue">سجّل دخولك للمتابعة</string>
+    <string name="show_password">إظهار كلمة المرور</string>
+    <string name="hide_password">إخفاء كلمة المرور</string>
+    <string name="language">اللغة</string>
+
+    <!-- Settings Screen -->
+    <string name="settings">الإعدادات</string>
+    <string name="general_settings">عام</string>
+    <string name="language_settings">اللغة</string>
+    <string name="current_language">الحالية: %s</string>
+    <string name="data_settings">إعدادات البيانات</string>
+    <string name="data_source">مصدر البيانات</string>
+    <string name="data_source_desc">تحديد مكان تخزين البيانات</string>
+    <string name="sync_settings">إعدادات المزامنة</string>
+    <string name="auto_sync">المزامنة التلقائية</string>
+    <string name="auto_sync_desc">مزامنة البيانات تلقائياً مع السيرفر</string>
+    <string name="manual_sync">مزامنة يدوية</string>
+    <string name="last_sync">آخر مزامنة: %s</string>
+    <string name="never_synced">لم تتم المزامنة بعد</string>
+    <string name="sync_now">مزامنة الآن</string>
+    <string name="syncing">جاري المزامنة...</string>
+    <string name="sync_complete">تمت المزامنة بنجاح</string>
+    <string name="sync_failed">فشلت المزامنة</string>
+
+    <!-- Staff Management -->
+    <string name="staff_management">إدارة الموظفين</string>
+    <string name="staff_management_desc">إدارة حسابات الموظفين والصلاحيات</string>
+    <string name="branch_management">إدارة الفروع</string>
+    <string name="branch_management_desc">إدارة فروع المؤسسة</string>
+
+    <!-- Account -->
+    <string name="account">الحساب</string>
+    <string name="logged_in_as">تم تسجيل الدخول كـ</string>
+    <string name="role">الدور</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="logout_confirm">هل أنت متأكد من تسجيل الخروج؟</string>
+    <string name="logout_confirm_message">ستحتاج لتسجيل الدخول مرة أخرى للوصول للتطبيق.</string>
+
+    <!-- About -->
+    <string name="about">حول التطبيق</string>
+    <string name="version">الإصدار</string>
+    <string name="developed_by">تم التطوير لمؤسسة دار مصر الخيرية</string>
+    <string name="contact_support">تواصل مع الدعم</string>
+
+    <!-- Owner Only -->
+    <string name="owner_only">للمالك فقط</string>
+    <string name="admin_only">للمدير فقط</string>
+
+    <!-- End of Day -->
+    <string name="end_of_day_sync">مزامنة نهاية اليوم</string>
+    <string name="end_of_day_desc">رفع الحضور اليومي إلى Google Sheets</string>
+    <string name="end_of_day_confirm">تشغيل مزامنة نهاية اليوم؟</string>
+    <string name="end_of_day_message">سيتم رفع جميع سجلات الحضور إلى Google Sheets.</string>
+    <string name="run_sync">تشغيل المزامنة</string>
+
+    <!-- ==================== SPRINT 11D - Statistics ==================== -->
+
+    <!-- Statistics Screen -->
+    <string name="statistics">الإحصائيات</string>
+    <string name="reports">التقارير</string>
+    <string name="daily_report">تقرير يومي</string>
+    <string name="branch_comparison">مقارنة الفروع</string>
+    <string name="staff_performance">أداء الموظفين</string>
+    <string name="export">تصدير</string>
+    <string name="filter">تصفية</string>
+    <string name="reset_filters">إعادة ضبط</string>
+    <string name="all">الكل</string>
+    <string name="rate">المعدل</string>
+    <string name="per_hour">في الساعة</string>
+    <string name="today">اليوم</string>
+    <string name="yesterday">أمس</string>
+    <string name="this_week">هذا الأسبوع</string>
+    <string name="this_month">هذا الشهر</string>
+    <string name="custom_range">مخصص</string>
+    <string name="from_date">من</string>
+    <string name="to_date">إلى</string>
+    <string name="data_view">عرض البيانات</string>
+    <string name="view_in_sheets">عرض في Sheets</string>
+    <string name="no_data_available">لا توجد بيانات</string>
+    <string name="showing_results">%1$d من %2$d سجل</string>
+    <string name="view_statistics">عرض التقارير</string>
+
+    <!-- ==================== ADD THESE TO YOUR strings-ar.xml ==================== -->
+
+    <!-- Statistics Screen - Historical Data Notice -->
+    <string name="historical_data_limited">البيانات التاريخية محدودة</string>
+    <string name="attendance_in_sheets">بيانات الحضور التاريخية متاحة فقط في جوجل شيت</string>
+    <string name="open_sheets">فتح Sheets</string>
+    <string name="guests_only_notice">بيانات الضيوف فقط متاحة لهذه الفترة</string>
+
+    <!-- Statistics Screen - Other Missing Strings -->
+    <string name="last_updated">آخر تحديث</string>
+    <!-- Sprint 13 - Branch Prefix Code System -->
+    <string name="select_branch">اختر الفرع</string>
+    <string name="please_select_branch">الرجاء اختيار فرع</string>
+    <string name="next_code_preview">التالي: %s</string>
+    <string name="beneficiary_code">رمز المستفيد</string>
+    <string name="enter_manually">إدخال يدوي</string>
+    <string name="use_auto">استخدام تلقائي</string>
+    <string name="auto_generated_code_hint">سيتم تعيين هذا الرمز تلقائياً عند الحفظ</string>
+    <string name="enter_code">أدخل الرمز</string>
+    <!-- ============================================================ -->
+    <!-- ADD THESE TO: res/values-ar/strings.xml (ARABIC)             -->
+    <!-- ============================================================ -->
+
+    <!-- Sprint 13: Branch & FullCode Support -->
+    <string name="branch">الفرع</string>
+
+
+    <!-- Code Fields -->
+    <string name="code_or_full_code">الكود أو الكود الكامل</string>
+
+    <string name="failed_to_generate_code">فشل في إنشاء الكود</string>
+
+    <!-- Branch Change -->
+    <string name="change_branch_title">تغيير الفرع؟</string>
+    <string name="change_branch_warning">تغيير الفرع سيعين كود جديد من الفرع الجديد. سيتم استبدال الكود الحالي.</string>
+    <string name="branch_change_warning">⚠️ تم تغيير الفرع - سيتم تعيين كود جديد</string>
+    <string name="new_code_will_be">الكود الجديد سيكون: %1$s</string>
+    <string name="confirm_change">تأكيد التغيير</string>
+
+    <!-- Manual Code Entry -->
+    <string name="original_code">الكود الأصلي</string>
+    <string name="code_will_change">سيتغير الكود</string>
+    <string name="invalid_code">كود غير صالح</string>
+    <string name="invalid_code_format">صيغة الكود غير صالحة</string>
+    <string name="code_label">الكود: %1$s</string>
+    <string name="login_time_format">وقت الدخول: %1$s</string>
+    <string name="next">التالي</string>
+    <string name="view_info">عرض المعلومات</string>
+
+    <!-- Sprint 14: Branch & Role Enforcement - Arabic Strings -->
+    <!-- Add these to your existing res/values-ar/strings.xml file -->
+
+    <!-- Staff Management Screen -->
+    <string name="staff_management_ar">Staff Management</string>
+    <string name="add_staff">إضافة موظف</string>
+    <string name="search_staff_placeholder">البحث بالاسم أو اسم المستخدم أو الفرع...</string>
+    <string name="all_branches">جميع الفروع</string>
+    <string name="all_roles">جميع الأدوار</string>
+    <string name="active_only">النشطين فقط</string>
+    <string name="total_staff">الإجمالي</string>
+    <string name="active_staff">نشط</string>
+    <string name="inactive_staff">غير نشط</string>
+    <string name="no_staff_found">لم يتم العثور على موظفين</string>
+    <string name="no_staff_matching_filters">لا يوجد موظفين مطابقين للفلتر</string>
+    <string name="clear_filters">مسح الفلتر</string>
+
+    <!-- Staff List Item -->
+    <string name="no_branch_assigned">لم يتم تعيين فرع</string>
+    <string name="inactive">غير نشط</string>
+    <string name="deactivate">تعطيل</string>
+    <string name="reactivate">تفعيل</string>
+
+    <!-- Roles -->
+
+    <string name="select_role">اختر الدور</string>
+
+    <!-- Edit Staff Dialog -->
+    <string name="edit_staff">تعديل موظف</string>
+    <string name="edit_staff_ar">Edit Staff</string>
+    <string name="display_name_en">الاسم (بالإنجليزية)</string>
+    <string name="display_name_ar">الاسم (بالعربية)</string>
+    <string name="cannot_change_own_role">لا يمكنك تغيير دورك الخاص</string>
+    <string name="owner_can_access_all_branches">المالك يمكنه الوصول لجميع الفروع</string>
+    <string name="active_account">حساب نشط</string>
+    <string name="account_can_login">هذا الحساب يمكنه تسجيل الدخول</string>
+    <string name="account_cannot_login">هذا الحساب لا يمكنه تسجيل الدخول</string>
+    <string name="cannot_deactivate_self">لا يمكنك تعطيل حسابك الخاص</string>
+
+
+    <!-- Create Staff Dialog -->
+    <string name="create_staff">إنشاء موظف</string>
+    <string name="create_staff_ar">Create Staff</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="username_requirements">على الأقل 3 أحرف، حروف وأرقام وشرطة سفلية فقط</string>
+    <string name="password_requirements">على الأقل 6 أحرف</string>
+    <string name="passwords_dont_match">كلمات المرور غير متطابقة</string>
+    <string name="branch_required_for_non_owner">اختيار الفرع مطلوب للحسابات غير المالك</string>
+    <string name="create_account">إنشاء الحساب</string>
+
+    <!-- Deactivate Dialog -->
+    <string name="deactivate_staff_title">تعطيل الموظف؟</string>
+    <string name="reactivate_staff_title">تفعيل الموظف؟</string>
+    <string name="deactivate_staff_message">%s لن يتمكن من تسجيل الدخول. يمكن التراجع عن هذا لاحقاً.</string>
+    <string name="reactivate_staff_message">%s سيتمكن من تسجيل الدخول مرة أخرى.</string>
+
+    <!-- Navigation -->
+>
+    <string name="clear">مسح</string>
+
+
+
+    <string name="role_owner_desc">صلاحيات كاملة لجميع الميزات والفروع</string>
+    <string name="role_admin_desc">يمكنه إدارة العمليات في الفرع المعين</string>
+    <string name="role_user_desc">العمليات الأساسية فقط</string>
+
+    <string name="no_branches_available">لا توجد فروع متاحة</string>
+    <string name="branch_code_prefix">رمز الفرع: %s</string>
+    <!-- Sprint 14: Account & Branch -->
+    <string name="account_deactivated">تم تعطيل الحساب</string>
+
+    <string name="current_branch">الفرع الحالي</string>
+    <string name="branch_changed_notification">تم تحديث الفرع الخاص بك</string>
+    <string name="search_staff">بحث عن موظف...</string>
+
+    <string name="show_all_staff">عرض كل الموظفين</string>
+    <string name="reactivate_staff">تفعيل الموظف</string>
+    <string name="reactivate_staff_confirm">تفعيل %1$s؟ سيتمكن من تسجيل الدخول مرة أخرى.</string>
+ >
+    <string name="show_all">عرض الكل</string>
+
+    <string name="you">أنت</string>
+
+    <!-- Status -->
+    <string name="active">نشط</string>
+
+    <!-- Deactivate Dialog -->
+    <string name="deactivate_staff">إلغاء تفعيل الموظف</string>
+    <string name="deactivate_staff_confirm">هل أنت متأكد من إلغاء تفعيل %1$s؟</string>
+
+
+
+</resources>

@@ -1,0 +1,30 @@
+{
+  "rules": {
+    "orgs": {
+      "$orgId": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        "queue": {
+          "$branchId": {
+            "$date": {
+              ".read": "auth != null",
+              ".write": "auth != null"
+            }
+          }
+        },
+        "beneficiaries": {
+          ".read": "auth != null",
+          ".write": "auth != null"
+        },
+        "branches": {
+          ".read": "auth != null",
+          ".write": "auth != null"
+        },
+        "staff": {
+          ".read": "auth != null",
+          ".write": "auth != null"
+        }
+      }
+    }
+  }
+}
